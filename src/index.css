@@ -3,6 +3,7 @@ html {
   @apply scroll-smooth tracking-wider leading-relaxed text-[17px];
 }
 body {
+  cursor: none;
   @apply box-border bg-gray-900 text-gray-100;
 }
 .btn-primary {

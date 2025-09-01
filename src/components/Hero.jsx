@@ -1,6 +1,6 @@
 import React, { useRef } from "react";
 import Type from "./Type";
-import profile from "../assets/images/profile.jpg";
+import profile from "../assets/images/smc.jpg";
 import { FaGraduationCap } from "react-icons/fa";
 import { motion } from "framer-motion";
 
