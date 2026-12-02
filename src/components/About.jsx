@@ -20,8 +20,10 @@ const About = () => {
           {/* Text Section */}
           <div className="w-full ">
             <p className="text-gray-100 text-justify text-[clamp(1rem,2.5vw,1.25rem)] leading-8 md:leading-9 font-light">
-              Passionate Full-Stack Developer with a strong academic excellence
-              and hands-on projects. Started as a self-taught developer in 2022
+              A BSc (Hons) Computing graduate from the University of Greenwich
+              with a strong foundation in software development and web technologies.
+              Gained industry experience through a Front-End Development internship
+              at a start-up technology company. Started as a self-taught developer in 2022
               and further enhanced my skills by joining NCC Education in 2023.
               Specialized in building full-stack applications using frontend
               frameworks like React, Vue, and Next.js, alongside server-side
