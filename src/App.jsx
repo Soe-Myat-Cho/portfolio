@@ -10,6 +10,7 @@ import Contact from "./components/Contact";
 import Scrolling from "./components/Scrolling";
 import ScrollingText from "./components/ScrollingText";
 import EducationTimeline from "./components/Edu";
+import Experience from "./components/Edu copy";
 import CustomCursor from "./components/CustomCursor";
 import SmoothCursor from "./components/SmoothCursor";
 
@@ -21,9 +22,11 @@ function App() {
       <Hero />
 
       <About />
+      <Experience />
+      <EducationTimeline />
       <Scrolling />
       <Project />
-      <EducationTimeline />
+
 
       <ScrollingText />
       {/* <Education /> */}

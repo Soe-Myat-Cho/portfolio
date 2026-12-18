@@ -1,16 +1,15 @@
 import React, { useRef } from "react";
 import Type from "./Type";
-import profile from "../assets/images/smc.jpg";
+import profile from "../assets/images/profile.jpg";
 import { FaGraduationCap } from "react-icons/fa";
 import { motion } from "framer-motion";
 
 const socialMediaLinks = [
   "https://www.linkedin.com/in/soe-myat-cho-8b8635352/",
   "https://github.com/Soe-Myat-Cho",
-  "https://web.facebook.com/soe.m.ic",
 ];
 
-const socialMediaIcons = ["logo-linkedin", "logo-github", "logo-facebook"];
+const socialMediaIcons = ["logo-linkedin", "logo-github",];
 
 const Hero = () => {
   const contactRef = useRef(null);

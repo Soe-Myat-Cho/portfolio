@@ -7,6 +7,7 @@ import "react-vertical-timeline-component/style.min.css";
 import { motion, AnimatePresence } from "framer-motion";
 import { FaGraduationCap } from "react-icons/fa";
 
+import bachelor from "../assets/images/bachelor.jpg";
 import lv4 from "../assets/images/lv4.jpg";
 import lv5 from "../assets/images/lv5.png";
 import jlpt from "../assets/images/jlpt.jpg";
@@ -14,10 +15,11 @@ import jlpt from "../assets/images/jlpt.jpg";
 const educationData = [
   {
     date: "2025 - 2026",
-    title: "BSc (Hons) Computer Science",
+    title: "BSc (Hons) Computing",
     subtitle: "University of Greenwich",
     description:
-      "I am currently attending the BSc (Hons) Computer Science degree offered by the University of Greenwich. This degree is equivalent to the final year of a UK honours degree and builds upon my previous academic qualifications in computing.",
+      "I hold a BSc (Hons) in Computing from the University of Greenwich, having completed the final-year programme that builds upon my previous academic qualifications in computing.",
+    img: bachelor,
   },
   {
     date: "2024 - 2025",
@@ -137,7 +139,7 @@ const EducationTimeline = () => {
             <motion.img
               src={selectedImg}
               alt="Preview"
-              className="w-11/12 sm:max-w-3xl max-h-[90vh] rounded-lg mt-8"
+              className="w-4.5/12 sm:max-w-3xl max-h-[90vh] rounded-lg mt-10"
               initial={{ scale: 0.8 }}
               animate={{ scale: 1 }}
               exit={{ scale: 0.8 }}

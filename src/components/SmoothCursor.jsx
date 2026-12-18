@@ -16,15 +16,15 @@ const SmoothCursor = () => {
 
   return (
     <motion.div
-      className="fixed top-0 left-0 w-9 h-9 border-1 bg-blue-400 border-gray-300 rounded-full pointer-events-none z-[9999] mix-blend-difference"
+      className="fixed top-0 left-0 w-4 h-4 border-1 bg-blue-400 border-gray-300 rounded-full pointer-events-none z-[9999] mix-blend-difference"
       animate={{
         x: mousePosition.x - 10,
         y: mousePosition.y - 10,
       }}
       transition={{
         type: "spring",
-        stiffness: 300,
-        damping: 20,
+        stiffness: 900,
+        damping: 32,
       }}
     />
   );

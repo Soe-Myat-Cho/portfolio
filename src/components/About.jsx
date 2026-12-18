@@ -2,8 +2,8 @@ import React from "react";
 
 const About = () => {
   const info = [
-    { text: "Completed Projects", count: "10" },
-    { text: "Academic Years", count: "3" },
+    // { text: "Completed Projects", count: "13" },
+    { text: "Academic Years", count: "4" },
   ];
 
   return (
