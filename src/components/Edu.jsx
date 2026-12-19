@@ -15,7 +15,7 @@ import jlpt from "../assets/images/jlpt.jpg";
 const educationData = [
   {
     date: "2025 - 2026",
-    title: "BSc (Hons) Computing",
+    title: "BACHELOR OF SCIENCE (Hons) COMPUTING",
     subtitle: "University of Greenwich",
     description:
       "I hold a BSc (Hons) in Computing from the University of Greenwich, having completed the final-year programme that builds upon my previous academic qualifications in computing.",
