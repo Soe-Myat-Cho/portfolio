@@ -11,7 +11,7 @@ const experience = {
   company: "Ova Space Technology Company",
   position: "Frontend Developer",
   type: "Internship",
-  date: "June 2025 - November 2025",
+  date: "June 2025 - September 2025",
   description:
     "Worked as a frontend developer intern, contributing to web application development and collaborating with the development team.",
   responsibilities: [
